@@ -1,0 +1,12 @@
+{
+  "name": "pitstop",
+  "description": "Performance Pitstop: 31 ajustes de velocidade, medidos um por vez.",
+  "owner": { "name": "Lucas Menezes", "url": "https://github.com/lucasmnzs" },
+  "plugins": [
+    {
+      "name": "performance-pitstop",
+      "source": "./",
+      "description": "Audita um app contra 31 ajustes de velocidade, mede de verdade e aplica um por vez, com antes e depois."
+    }
+  ]
+}

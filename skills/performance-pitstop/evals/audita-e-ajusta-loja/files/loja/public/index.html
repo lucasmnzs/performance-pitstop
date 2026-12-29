@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedidos da loja</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900">
+  <link rel="stylesheet" href="/estilo.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header><h1>Pedidos da loja</h1><span id="saudacao"></span></header>
+  <nav id="menu"></nav>
+  <section><h2>Resumo</h2><p id="resumo">Carregando...</p></section>
+  <section>
+    <h2>Buscar cliente</h2>
+    <input id="busca" placeholder="Nome do cliente" autocomplete="off">
+    <ul id="clientes"></ul>
+  </section>
+  <section><h2>Pedidos</h2><table><tbody id="pedidos"><tr><td>Carregando...</td></tr></tbody></table></section>
+  <section><h2>Produtos</h2><div id="produtos" class="grade"></div></section>
+</body>
+</html>

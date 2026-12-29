@@ -1,0 +1,10 @@
+{
+  "name": "performance-pitstop",
+  "version": "1.0.0",
+  "description": "Audita um app contra 31 ajustes de velocidade, mede de verdade e aplica um por vez, com antes e depois.",
+  "author": { "name": "Lucas Menezes", "url": "https://github.com/lucasmnzs" },
+  "homepage": "https://github.com/lucasmnzs/performance-pitstop",
+  "repository": "https://github.com/lucasmnzs/performance-pitstop",
+  "license": "MIT",
+  "keywords": ["performance", "web-vitals", "auditoria", "otimizacao", "frontend", "banco-de-dados"]
+}

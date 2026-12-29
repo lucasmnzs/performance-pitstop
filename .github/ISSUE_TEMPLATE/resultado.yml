@@ -1,0 +1,24 @@
+name: Conta como foi
+description: Usou no seu app? Mostre o antes e depois
+labels: [resultado]
+body:
+  - type: markdown
+    attributes:
+      value: "Resultado ruim também vale: ajuda a acertar as notas dos ajustes. Não cole endereço interno nem dado de cliente."
+  - type: textarea
+    id: tabela
+    attributes:
+      label: Antes e depois
+      description: A tabela do seu `docs/performance/RELATORIO.md` serve.
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Tecnologia do app
+    validations:
+      required: true
+  - type: textarea
+    id: surpresa
+    attributes:
+      label: O que surpreendeu, faltou ou atrapalhou

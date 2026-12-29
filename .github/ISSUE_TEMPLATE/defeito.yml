@@ -1,0 +1,31 @@
+name: Defeito
+description: A skill errou, travou ou deu uma recomendação ruim
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Antes de colar qualquer coisa, tire senhas, chaves, endereços internos e dados de clientes."
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu
+      description: O que você pediu, o que esperava e o que veio.
+    validations:
+      required: true
+  - type: input
+    id: ajuste
+    attributes:
+      label: Número do ajuste, se for sobre um deles
+      placeholder: "08"
+  - type: input
+    id: stack
+    attributes:
+      label: Tecnologia do app
+      placeholder: Next.js 16 e Supabase
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Sistema, versão do Python e do Node
+      placeholder: Windows 11, Python 3.13, Node 24

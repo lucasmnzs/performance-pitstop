@@ -1,0 +1,43 @@
+{
+  "versao": "1.0",
+  "fonte": "Reel de @euluccapolizeli, \"31 ajustes de velocidade pra pedir pro Claude\" (29/12/2026)",
+  "niveis": {
+    "base": "Vale desde o MVP: barato e quase sempre dá retorno",
+    "contexto": "Depende do tipo de app ou de um sintoma medido",
+    "crescimento": "Quando o uso cresce, ou antes se for só uma configuração",
+    "escala": "Só com tráfego de verdade"
+  },
+  "itens": [
+    {"id": "01", "nome": "Esqueleto no carregamento", "area": "percepcao", "nivel": "base", "ref": "tela.md", "metrica": "tempo até o primeiro retorno visual; CLS na troca"},
+    {"id": "02", "nome": "Imagens em WebP ou AVIF, em tamanhos diferentes", "area": "tela", "nivel": "base", "ref": "tela.md", "metrica": "KB de imagem na primeira carga; LCP"},
+    {"id": "03", "nome": "Sem chamadas duplicadas à API", "area": "api", "nivel": "base", "ref": "api.md", "metrica": "número de chamadas por tela"},
+    {"id": "04", "nome": "Debounce na busca e no autocomplete", "area": "api", "nivel": "base", "ref": "api.md", "metrica": "chamadas ao digitar uma palavra de 10 letras"},
+    {"id": "05", "nome": "Paginação", "area": "api", "nivel": "base", "ref": "api.md", "metrica": "KB e linhas por resposta; tempo da listagem"},
+    {"id": "06", "nome": "CDN para os arquivos estáticos", "area": "rede", "nivel": "crescimento", "ref": "rede.md", "metrica": "TTFB dos estáticos a partir de onde o usuário está"},
+    {"id": "07", "nome": "Fila em segundo plano para tarefas lentas", "area": "servidor", "nivel": "crescimento", "ref": "servidor.md", "metrica": "tempo de resposta da rota que dispara a tarefa"},
+    {"id": "08", "nome": "Corrigir consultas N+1", "area": "banco", "nivel": "base", "ref": "banco.md", "metrica": "número de consultas por requisição, com 10 e com 100 linhas"},
+    {"id": "09", "nome": "Compressão Brotli ou GZIP", "area": "rede", "nivel": "crescimento", "ref": "rede.md", "metrica": "KB transferidos de HTML, JS, CSS e JSON"},
+    {"id": "10", "nome": "Cache dos dados mais acessados (Redis), com expiração", "area": "servidor", "nivel": "crescimento", "ref": "servidor.md", "metrica": "taxa de acerto; tempo com acerto e sem acerto"},
+    {"id": "11", "nome": "Remover dependências sem uso ou pesadas", "area": "rede", "nivel": "base", "ref": "rede.md", "metrica": "KB de JavaScript da página"},
+    {"id": "12", "nome": "Tempo limite em APIs externas, com alternativa", "area": "api", "nivel": "base", "ref": "api.md", "metrica": "tempo de resposta com a API externa travada"},
+    {"id": "13", "nome": "Streaming da resposta de IA", "area": "percepcao", "nivel": "contexto", "ref": "tela.md", "metrica": "tempo até a primeira palavra"},
+    {"id": "14", "nome": "UI otimista", "area": "percepcao", "nivel": "contexto", "ref": "tela.md", "metrica": "tempo entre o clique e a mudança na tela"},
+    {"id": "15", "nome": "Lazy load de imagens abaixo da dobra", "area": "tela", "nivel": "base", "ref": "tela.md", "metrica": "KB e número de imagens na primeira carga"},
+    {"id": "16", "nome": "Requisições independentes em paralelo", "area": "api", "nivel": "base", "ref": "api.md", "metrica": "tempo da rota: perto da mais lenta, não da soma"},
+    {"id": "17", "nome": "Índices para as consultas mais comuns", "area": "banco", "nivel": "crescimento", "ref": "banco.md", "metrica": "tempo e linhas lidas no EXPLAIN ANALYZE"},
+    {"id": "18", "nome": "OpenTelemetry e as 5 requisições mais lentas", "area": "medir", "nivel": "escala", "ref": "medir.md", "metrica": "existe a lista das 5 piores, por tempo total"},
+    {"id": "19", "nome": "Servidor na mesma região do banco", "area": "servidor", "nivel": "crescimento", "ref": "servidor.md", "metrica": "tempo de um SELECT 1 a partir do servidor"},
+    {"id": "20", "nome": "Render no servidor ou no build (SSR/SSG)", "area": "rede", "nivel": "contexto", "ref": "rede.md", "metrica": "texto presente no HTML inicial; LCP"},
+    {"id": "21", "nome": "Scripts de terceiros depois da página pronta", "area": "rede", "nivel": "base", "ref": "rede.md", "metrica": "TBT; scripts de terceiros antes do LCP"},
+    {"id": "22", "nome": "JavaScript dividido por página", "area": "rede", "nivel": "contexto", "ref": "rede.md", "metrica": "KB de JavaScript na primeira página"},
+    {"id": "23", "nome": "Listas virtuais", "area": "tela", "nivel": "contexto", "ref": "tela.md", "metrica": "nós no DOM; tarefas longas ao rolar"},
+    {"id": "24", "nome": "Buscar só as colunas que a tela usa", "area": "banco", "nivel": "base", "ref": "banco.md", "metrica": "KB da resposta; tempo da consulta"},
+    {"id": "25", "nome": "Pool de conexões", "area": "banco", "nivel": "crescimento", "ref": "banco.md", "metrica": "conexões abertas sob uso; tempo para obter conexão"},
+    {"id": "26", "nome": "Menos re-render", "area": "tela", "nivel": "contexto", "ref": "tela.md", "metrica": "componentes redesenhados por interação; tarefas longas"},
+    {"id": "27", "nome": "Cache do navegador com nome versionado", "area": "rede", "nivel": "crescimento", "ref": "rede.md", "metrica": "KB transferidos na segunda visita"},
+    {"id": "28", "nome": "Várias instâncias com balanceamento e health check", "area": "servidor", "nivel": "escala", "ref": "servidor.md", "metrica": "p95 sob carga; falhas ao derrubar uma instância"},
+    {"id": "29", "nome": "Fontes no próprio site, só os pesos usados", "area": "tela", "nivel": "base", "ref": "tela.md", "metrica": "número e KB de fontes; CLS"},
+    {"id": "30", "nome": "Velocidade real: Core Web Vitals de quem usa", "area": "medir", "nivel": "base", "ref": "medir.md", "metrica": "existe p75 de LCP, INP e CLS por página"},
+    {"id": "31", "nome": "Teste em celular e rede lentos", "area": "medir", "nivel": "base", "ref": "medir.md", "metrica": "tempo até o conteúdo principal com CPU 4x mais lenta e 4G lento ou 3G"}
+  ]
+}
