@@ -115,9 +115,9 @@ Cada achado diz de onde veio: **medido**, **visto no código** ou **suposição*
 ### Como cada ajuste é decidido
 
 ```mermaid
-flowchart LR
-    A[Troca<br>uma peça] --> B[Mede de novo,<br>igual à primeira vez]
-    B --> C{Resposta certa e<br>ganho acima do ruído?}
+flowchart TD
+    A[Troca uma peça] --> B[Mede de novo,<br>igual à primeira vez]
+    B --> C{Resposta certa<br>e ganho acima<br>do ruído?}
     C -- Sim --> D[Mantém, registra<br>e mostra o próximo]
     C -- Não --> E[Recomenda desfazer<br>e explica]
 ```
